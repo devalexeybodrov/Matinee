@@ -12,6 +12,7 @@
 		58CCCDE58FC4B8D42D20B885 /* ProgramView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCB8E58623EB49DD182BC052 /* ProgramView.swift */; };
 		5FBA997E01B4AA60920592FF /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC8F6FDBF5B3BA4EC4E139E3 /* AppDelegate.swift */; };
 		E5BC493FCD2DEC87CA29B4CE /* FilmRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3EB40F6D1DF52E22ABD184D6 /* FilmRow.swift */; };
+		EF3CC692C4741DEFAA705B89 /* Poster.swift in Sources */ = {isa = PBXBuildFile; fileRef = EBFDE991FF476867766A7256 /* Poster.swift */; };
 		F53C95EC5BFEAA6441EEE597 /* CinemaViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 66B85BEF33A1922C90BF9205 /* CinemaViewModel.swift */; };
 /* End PBXBuildFile section */
 
@@ -33,6 +34,7 @@
 		8C82FF25D25F9230B9FC7087 /* CinemaTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CinemaTests.swift; sourceTree = "<group>"; };
 		BCB8E58623EB49DD182BC052 /* ProgramView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProgramView.swift; sourceTree = "<group>"; };
 		CE63126926CEB8232885CBA5 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		EBFDE991FF476867766A7256 /* Poster.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Poster.swift; sourceTree = "<group>"; };
 		F36A06A5EBEE5B2EB05F0353 /* Matinee.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Matinee.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		FC8F6FDBF5B3BA4EC4E139E3 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
@@ -45,6 +47,7 @@
 				66B85BEF33A1922C90BF9205 /* CinemaViewModel.swift */,
 				3EB40F6D1DF52E22ABD184D6 /* FilmRow.swift */,
 				CE63126926CEB8232885CBA5 /* Info.plist */,
+				EBFDE991FF476867766A7256 /* Poster.swift */,
 				BCB8E58623EB49DD182BC052 /* ProgramView.swift */,
 				44DD0E49FF67255D0C83183B /* Screening.swift */,
 			);
@@ -162,6 +165,7 @@
 				5FBA997E01B4AA60920592FF /* AppDelegate.swift in Sources */,
 				F53C95EC5BFEAA6441EEE597 /* CinemaViewModel.swift in Sources */,
 				E5BC493FCD2DEC87CA29B4CE /* FilmRow.swift in Sources */,
+				EF3CC692C4741DEFAA705B89 /* Poster.swift in Sources */,
 				58CCCDE58FC4B8D42D20B885 /* ProgramView.swift in Sources */,
 				189C30E14332D48715D3D749 /* Screening.swift in Sources */,
 			);

@@ -7,6 +7,7 @@ struct FilmRow: View {
 
     var body: some View {
         HStack(spacing: 14) {
+            Poster(style: film.artwork)
             VStack(alignment: .leading, spacing: 6) {
                 Text(film.title).font(.headline)
                 Text("\(film.genre) · \(film.duration) min")
