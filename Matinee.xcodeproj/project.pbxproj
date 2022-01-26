@@ -11,6 +11,7 @@
 		2C9E86208677BC9955B0ABD8 /* CinemaTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C82FF25D25F9230B9FC7087 /* CinemaTests.swift */; };
 		58CCCDE58FC4B8D42D20B885 /* ProgramView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCB8E58623EB49DD182BC052 /* ProgramView.swift */; };
 		5FBA997E01B4AA60920592FF /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC8F6FDBF5B3BA4EC4E139E3 /* AppDelegate.swift */; };
+		6E0706B38ECFCB802FE6A9D7 /* InvitationSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C7768BF859B168DFDFE9B69 /* InvitationSheet.swift */; };
 		E5BC493FCD2DEC87CA29B4CE /* FilmRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3EB40F6D1DF52E22ABD184D6 /* FilmRow.swift */; };
 		EF3CC692C4741DEFAA705B89 /* Poster.swift in Sources */ = {isa = PBXBuildFile; fileRef = EBFDE991FF476867766A7256 /* Poster.swift */; };
 		F53C95EC5BFEAA6441EEE597 /* CinemaViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 66B85BEF33A1922C90BF9205 /* CinemaViewModel.swift */; };
@@ -31,6 +32,7 @@
 		3EB40F6D1DF52E22ABD184D6 /* FilmRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FilmRow.swift; sourceTree = "<group>"; };
 		44DD0E49FF67255D0C83183B /* Screening.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Screening.swift; sourceTree = "<group>"; };
 		66B85BEF33A1922C90BF9205 /* CinemaViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CinemaViewModel.swift; sourceTree = "<group>"; };
+		8C7768BF859B168DFDFE9B69 /* InvitationSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InvitationSheet.swift; sourceTree = "<group>"; };
 		8C82FF25D25F9230B9FC7087 /* CinemaTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CinemaTests.swift; sourceTree = "<group>"; };
 		BCB8E58623EB49DD182BC052 /* ProgramView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProgramView.swift; sourceTree = "<group>"; };
 		CE63126926CEB8232885CBA5 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
@@ -47,6 +49,7 @@
 				66B85BEF33A1922C90BF9205 /* CinemaViewModel.swift */,
 				3EB40F6D1DF52E22ABD184D6 /* FilmRow.swift */,
 				CE63126926CEB8232885CBA5 /* Info.plist */,
+				8C7768BF859B168DFDFE9B69 /* InvitationSheet.swift */,
 				EBFDE991FF476867766A7256 /* Poster.swift */,
 				BCB8E58623EB49DD182BC052 /* ProgramView.swift */,
 				44DD0E49FF67255D0C83183B /* Screening.swift */,
@@ -165,6 +168,7 @@
 				5FBA997E01B4AA60920592FF /* AppDelegate.swift in Sources */,
 				F53C95EC5BFEAA6441EEE597 /* CinemaViewModel.swift in Sources */,
 				E5BC493FCD2DEC87CA29B4CE /* FilmRow.swift in Sources */,
+				6E0706B38ECFCB802FE6A9D7 /* InvitationSheet.swift in Sources */,
 				EF3CC692C4741DEFAA705B89 /* Poster.swift in Sources */,
 				58CCCDE58FC4B8D42D20B885 /* ProgramView.swift in Sources */,
 				189C30E14332D48715D3D749 /* Screening.swift in Sources */,
