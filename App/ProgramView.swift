@@ -30,7 +30,11 @@ struct ProgramView: View {
                         Text("No showings found.").foregroundColor(.secondary)
                     }
                     ForEach(model.results) { film in
-                        FilmRow(film: film, saved: model.saved.contains(film.id)) {
+                        FilmRow(
+                            film: film,
+                            saved: model.saved.contains(film.id),
+                            conflict: model.conflict(for: film)
+                        ) {
                             model.toggle(film)
                         }
                     }

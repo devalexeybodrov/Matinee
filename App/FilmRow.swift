@@ -3,6 +3,7 @@ import SwiftUI
 struct FilmRow: View {
     let film: Screening
     let saved: Bool
+    let conflict: Screening?
     let toggle: () -> Void
 
     @State private var sharing = false
@@ -15,6 +16,11 @@ struct FilmRow: View {
                 Text("\(film.genre) · \(film.duration) min")
                     .font(.subheadline)
                     .foregroundColor(.secondary)
+                if let other = conflict {
+                    Text("Overlaps with " + other.title + " at " + other.time)
+                        .font(.footnote)
+                        .foregroundColor(.orange)
+                }
                 Button { sharing = true } label: {
                     HStack(spacing: 6) {
                         Text(film.time).font(.headline.monospacedDigit())
