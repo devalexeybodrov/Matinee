@@ -35,4 +35,26 @@ final class CinemaTests: XCTestCase {
         }
         XCTAssertNil(reference)
     }
+
+    func testFilteringOutASavedFilmDoesNotHideAConflict() throws {
+        let model = CinemaViewModel()
+        let first = try XCTUnwrap(model.results.first)
+        model.toggle(first)
+        XCTAssertNil(model.conflict(for: first))
+        model.query = "pear"
+        let pear = try XCTUnwrap(model.results.first)
+        XCTAssertEqual(model.conflict(for: pear), first)
+        model.toggle(first)
+        XCTAssertNil(model.conflict(for: pear))
+    }
+
+    func testTwoFilmsCanMeetAtTheSameMinute() {
+        let first = Screening(id: 1, title: "A", genre: "Drama", start: 780, duration: 90, artwork: .mountain)
+        let next = Screening(id: 2, title: "B", genre: "Drama", start: 870, duration: 90, artwork: .orchard)
+        let model = CinemaViewModel(program: [first, next])
+        model.toggle(first)
+        XCTAssertNil(model.conflict(for: next))
+        model.toggle(next)
+        XCTAssertNil(model.conflict(for: first))
+    }
 }
