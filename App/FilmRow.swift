@@ -38,7 +38,7 @@ struct FilmRow: View {
                     .foregroundColor(.indigo)
                     .frame(width: 44, height: 44)
             }
-            .accessibilityLabel(saved ? "Remove from saved" : "Save showing")
+            .accessibilityLabel((saved ? "Remove " : "Save ") + film.title + " at " + film.time)
         }
         .sheet(isPresented: $sharing) {
             InvitationSheet(text: film.invitation)
